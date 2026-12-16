@@ -3,10 +3,22 @@
 // =====================================
 
 export const invitationData = {
+
+// बॅकग्राउंड म्युझिक फाइल (public/music/wedding.mp3)
+  bgMusic: "/music/wedding.mp3",
+
+  // नवरदेवाचे आजी-आजोबा
   grandparents: {
     motherName: "श्रीमती शांताबाई तुकाराम देशमुख",
     fatherName: "श्री. तुकाराम रामराव देशमुख",
-    relation: "आपले नातू",
+relation: "यांचे नातू",
+  },
+
+  // नवरीचे आजी-आजोबा (नवीन जोडलेले)
+  brideGrandparents: {
+    motherName: "श्रीमती पार्वतीबाई बाळासाहेब पाटील",
+    fatherName: "श्री. बाळासाहेब गोविंदराव पाटील",
+relation: "यांची नात",
   },
 
   groomTitle: "चि.",
@@ -16,8 +28,7 @@ export const invitationData = {
   brideName: "प्रिया",
 
   // नवरी-नवरदेवाचा मुख्य फोटो (Box उघडल्यावर पहिले दिसेल)
-  couplePhoto:
-    "https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=900",
+  couplePhoto: "/images/couplePhoto.png",
   coupleQuote: "दोन मनांचे सुंदर मिलन, आयुष्यभराची साथ...",
 
   groomFamily: {
@@ -40,19 +51,18 @@ export const invitationData = {
     subtitle: "पिवळ्या रंगाची उधळण आणि आनंदाचा सोहळा",
     date: "१२ फेब्रुवारी २०२७",
     time: "सकाळी १०:०० वाजता",
-    venue: "राजवाडा मंगल कार्यालय, वसमत रोड, परभणी",
+    venue: "वसमत रोड, परभणी",
     description:
       "प्रेम, हास्य आणि मंगलमय आशीर्वादांनी नटलेल्या या हळदी समारंभात आपले सहर्ष स्वागत आहे.",
-    photo:
-      "https://images.unsplash.com/photo-1519741497674-611481863552?w=900",
-  },
+
+photo: "/images/haldi.png",  },
 
   sangeet: {
     title: "मेहंदी आणि संगीत",
     subtitle: "सूर, ताल आणि आनंदाची मैफल",
     date: "१२ फेब्रुवारी २०२७",
     time: "सायंकाळी ०७:०० वाजता",
-    venue: "रॉयल पॅलेस लॉन्स, जिंतूर रोड, परभणी",
+    venue: "जिंतूर रोड, परभणी",
     description:
       "मेंदीच्या रंगात आणि संगीताच्या सुरांत न्हाऊन निघालेल्या या खास संध्याकाळी नक्की या.",
   },
@@ -62,7 +72,7 @@ export const invitationData = {
     subtitle: "गोरज मुहूर्तावर मंगल परिणय",
     date: "१३ फेब्रुवारी २०२७",
     time: "सकाळी ११:३० वाजता",
-    venue: "राजवाडा मंगल कार्यालय, वसमत रोड",
+    venue: "वसमत रोड",
     address: "परभणी, महाराष्ट्र - ४३१४०१",
     mapLink: "https://www.google.com/maps/search/?api=1&query=Parbhani+Maharashtra",
   },
