@@ -1,0 +1,32 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+/* =====================================
+   GLOBAL DESIGN
+===================================== */
+
+/* Reveal the inner invitation */
+
+.royal-card {
+  overflow: visible;
+}
+
+.royal-front-panel {
+  transform-origin: bottom center;
+  transition: transform 1.1s cubic-bezier(.65,.05,.36,1);
+}
+
+.royal-invite.is-opening .royal-front-panel {
+  transform: rotateX(-100deg);
+}
+
+.royal-invite.is-opening .royal-top-flap {
+  pointer-events: none;
+}
+
+.royal-invite.is-opening .royal-card-action {
+  opacity: 0;
+  transition: opacity .3s ease;
+}

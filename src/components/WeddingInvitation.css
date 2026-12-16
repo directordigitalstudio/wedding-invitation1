@@ -1,0 +1,532 @@
+/* ==========================================
+   ROYAL MULTI-PAGE INVITATION (MOBILE PERFECT)
+========================================== */
+
+.invitation-inside {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #fffaf5;
+  border-radius: inherit;
+}
+
+.invitation-scroll-container {
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* Clean look on Firefox */
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+
+.invitation-scroll-container::-webkit-scrollbar {
+  display: none; /* Clean look on Chrome/Safari */
+}
+
+/* प्रत्येक स्वतंत्र पेज पूर्ण बॉक्समध्ये बसेल */
+.invitation-snap-page {
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  padding: clamp(8px, 2.2vw, 14px);
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(
+      ellipse at top,
+      rgba(255, 255, 255, 1),
+      rgba(255, 246, 238, 0.96) 65%
+    ),
+    #fceee9;
+}
+
+/* ==========================================
+   GOLDEN ROYAL BORDER
+========================================== */
+
+.invitation-border {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: clamp(18px, 4vw, 28px) clamp(14px, 3.8vw, 24px);
+  border: 1.5px solid #d5b56e;
+  border-radius: clamp(18px, 4vw, 26px);
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.99),
+    rgba(255, 250, 242, 0.98)
+  );
+  box-shadow:
+    inset 0 0 0 3px #fff,
+    inset 0 0 0 4.5px #d9b96f,
+    0 4px 16px rgba(126, 83, 51, 0.08);
+  color: #513b39;
+  font-family: "Noto Serif Devanagari", serif;
+  text-align: center;
+  overflow: hidden;
+}
+
+.invitation-border.haldi-theme {
+  background: linear-gradient(145deg, #fffdf2, #fdf1c7);
+  border-color: #d9a528;
+}
+
+.invitation-border.sangeet-theme {
+  background: linear-gradient(145deg, #fff9fb, #fce8ef);
+}
+
+.invitation-border.ashirwad-theme {
+  background: linear-gradient(145deg, #fffcf5, #f9ebd2);
+}
+
+/* 4 कोपऱ्यांची नक्षी */
+.corner-curve {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid #cfa955;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.corner-curve::after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border: 1.5px solid #cfa955;
+  border-radius: 50%;
+}
+
+.corner-curve.top-left {
+  top: 8px;
+  left: 8px;
+  border-right: none;
+  border-bottom: none;
+  border-top-left-radius: 14px;
+}
+.corner-curve.top-left::after {
+  top: 6px;
+  left: 6px;
+  border-left-color: transparent;
+}
+
+.corner-curve.top-right {
+  top: 8px;
+  right: 8px;
+  border-left: none;
+  border-bottom: none;
+  border-top-right-radius: 14px;
+}
+.corner-curve.top-right::after {
+  top: 6px;
+  right: 6px;
+  border-right-color: transparent;
+}
+
+.corner-curve.bottom-left {
+  bottom: 8px;
+  left: 8px;
+  border-right: none;
+  border-top: none;
+  border-bottom-left-radius: 14px;
+}
+.corner-curve.bottom-left::after {
+  bottom: 6px;
+  left: 6px;
+  border-left-color: transparent;
+}
+
+.corner-curve.bottom-right {
+  bottom: 8px;
+  right: 8px;
+  border-left: none;
+  border-top: none;
+  border-bottom-right-radius: 14px;
+}
+.corner-curve.bottom-right::after {
+  bottom: 6px;
+  right: 6px;
+  border-right-color: transparent;
+}
+
+/* ==========================================
+   PAGE 1: COUPLE HERO PAGE STYLING
+========================================== */
+
+.hero-mantra {
+  font-size: clamp(12px, 3.2vw, 14px);
+  font-weight: 600;
+  color: #963e5b;
+  margin: 0;
+}
+
+.hero-tagline {
+  font-size: clamp(11px, 2.8vw, 13px);
+  letter-spacing: 0.14em;
+  color: #a6782e;
+  margin: 2px 0 0;
+}
+
+.couple-photo-arch {
+  width: clamp(185px, 52vw, 240px);
+  height: clamp(235px, 65vw, 310px);
+  border-radius: 130px 130px 22px 22px;
+  border: 3px solid #d5b56e;
+  padding: 4px;
+  background: #fff;
+  box-shadow: 0 10px 24px rgba(130, 88, 34, 0.18);
+  overflow: hidden;
+  margin: 6px 0;
+}
+
+.couple-photo-arch img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 124px 124px 18px 18px;
+  display: block;
+}
+
+.hero-couple-names {
+  font-size: clamp(24px, 6.8vw, 34px);
+  font-weight: 700;
+  color: #963e5b;
+  margin: 4px 0 0;
+  line-height: 1.25;
+}
+
+.hero-couple-names .heart-symbol {
+  color: #d49b2a;
+  margin: 0 6px;
+  font-size: 0.85em;
+}
+
+.hero-quote {
+  font-size: clamp(12px, 3.2vw, 14px);
+  color: #745b4f;
+  max-width: 90%;
+  line-height: 1.5;
+  margin: 2px 0;
+}
+
+/* ==========================================
+   PAGE 2: MAIN INVITATION TYPOGRAPHY
+========================================== */
+
+.ganesh-glow {
+  width: clamp(54px, 14vw, 68px);
+  height: clamp(54px, 14vw, 68px);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(
+    circle,
+    rgba(244, 216, 157, 0.55),
+    transparent 75%
+  );
+}
+
+.ganesh-glow img {
+  width: 82%;
+  height: 82%;
+  object-fit: contain;
+}
+
+.sanskrit-shlok {
+  font-size: clamp(11px, 3vw, 13.5px);
+  line-height: 1.55;
+  color: #963e5b;
+  font-weight: 500;
+  margin: 2px 0;
+}
+
+.gold-divider,
+.sang-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 75%;
+  margin: 3px 0;
+}
+
+.gold-divider span,
+.sang-divider span {
+  flex: 1;
+  height: 1px;
+  background: #d9b263;
+}
+
+.gold-divider i {
+  font-style: normal;
+  color: #c99635;
+  font-size: 13px;
+}
+
+.sang-divider b {
+  color: #b88328;
+  font-size: clamp(12px, 3.2vw, 14px);
+}
+
+.label-small {
+  font-size: clamp(11px, 2.9vw, 13px);
+  color: #6b564e;
+  margin: 0;
+}
+
+.elder-names {
+  font-size: clamp(14px, 3.8vw, 17px);
+  font-weight: 700;
+  color: #963e5b;
+  line-height: 1.35;
+  margin: 2px 0;
+}
+
+.person-name {
+  font-size: clamp(22px, 6.2vw, 30px);
+  font-weight: 700;
+  color: #963e5b;
+  line-height: 1.25;
+  margin: 2px 0;
+}
+
+.person-name span {
+  color: #c58d27;
+  font-size: 0.78em;
+}
+
+.parents-subtext {
+  font-size: clamp(11px, 2.9vw, 12.5px);
+  color: #79645d;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.invite-body-text {
+  font-size: clamp(12px, 3.2vw, 14px);
+  line-height: 1.6;
+  color: #4f3a34;
+  max-width: 94%;
+  margin: 4px 0;
+}
+
+/* ==========================================
+   EVENT PAGES (HALDI, SANGEET, WEDDING)
+========================================== */
+
+.section-kicker {
+  font-size: clamp(11px, 3vw, 13px);
+  font-weight: 600;
+  color: #a87928;
+  margin: 0;
+}
+
+.event-icon {
+  font-size: clamp(28px, 7vw, 36px);
+  line-height: 1;
+}
+
+.section-heading {
+  font-size: clamp(22px, 6vw, 30px);
+  font-weight: 700;
+  color: #963e5b;
+  line-height: 1.25;
+  margin: 2px 0;
+}
+
+.haldi-heading {
+  color: #8c5c12;
+}
+
+.section-subheading {
+  font-size: clamp(11.5px, 3.1vw, 13.5px);
+  color: #7c624c;
+  margin: 0;
+}
+
+.event-photo-frame {
+  width: clamp(115px, 32vw, 145px);
+  height: clamp(115px, 32vw, 145px);
+  border-radius: 50%;
+  border: 3px solid #fff;
+  box-shadow: 0 6px 16px rgba(150, 105, 25, 0.2);
+  overflow: hidden;
+  margin: 4px 0;
+}
+
+.event-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.event-description {
+  font-size: clamp(12px, 3.2vw, 14px);
+  line-height: 1.55;
+  color: #5b463c;
+  max-width: 92%;
+  margin: 2px 0;
+}
+
+.info-cards-stack {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(6px, 1.8vw, 10px);
+  margin: 4px 0;
+}
+
+.wedding-info-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: clamp(7px, 2vw, 10px) 10px;
+  border: 1px solid #e5d3a8;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 2px 8px rgba(160, 119, 51, 0.06);
+}
+
+.wedding-info-card small {
+  color: #8a6b54;
+  font-size: clamp(11px, 2.8vw, 12px);
+  font-weight: 600;
+}
+
+.wedding-info-card strong {
+  color: #9b435e;
+  font-size: clamp(13px, 3.5vw, 15.5px);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.address-sub {
+  font-size: clamp(11px, 2.8vw, 12px);
+  color: #79645d;
+}
+
+.map-action-btn {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 30px;
+  border: 1px solid #c59638;
+  background: #fff8e7;
+  color: #8a5c14;
+  font-size: clamp(12px, 3.1vw, 13.5px);
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.map-action-btn:hover {
+  background: #c59638;
+  color: #fff;
+}
+
+/* ==========================================
+   PAGE 6: ASHIRWAD PAGE
+========================================== */
+
+.ashirwad-ornament {
+  font-size: 20px;
+  color: #c49a45;
+  letter-spacing: 6px;
+}
+
+.ashirwad-message {
+  font-size: clamp(13px, 3.5vw, 15px);
+  line-height: 1.75;
+  color: #543d36;
+  max-width: 92%;
+  margin: 4px 0;
+}
+
+.ashirwad-couple-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 20px;
+  border-radius: 30px;
+  border: 1px solid #d5b56e;
+  background: #fff;
+  font-size: clamp(16px, 4.4vw, 20px);
+  font-weight: 700;
+  color: #963e5b;
+  box-shadow: 0 4px 12px rgba(170, 128, 56, 0.12);
+}
+
+.ashirwad-couple-badge i {
+  font-style: normal;
+  color: #d49b2a;
+}
+
+.ashirwad-hosts {
+  font-size: clamp(13px, 3.5vw, 15px);
+  font-weight: 700;
+  color: #8a5c14;
+  margin: 4px 0 0;
+}
+
+.ashirwad-footer {
+  font-size: clamp(11.5px, 3vw, 13px);
+  color: #7c6258;
+  margin: 0;
+}
+
+.close-card-btn {
+  margin-top: 6px;
+  border: 1px solid #b58938;
+  border-radius: 30px;
+  padding: 8px 22px;
+  background: linear-gradient(135deg, #174b43, #0f332d);
+  color: #ffeec7;
+  font-family: inherit;
+  font-size: clamp(12px, 3.1vw, 13.5px);
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(18, 62, 55, 0.25);
+}
+
+/* ==========================================
+   MINIMAL SCROLL CUE (पुढचे पेज न सांगता)
+========================================== */
+
+.scroll-cue {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  font-size: clamp(10px, 2.7vw, 11.5px);
+  color: #9e7437;
+  opacity: 0.9;
+  padding-top: 2px;
+}
+
+.bounce-arrow {
+  font-size: 16px;
+  line-height: 1;
+  animation: bounceDown 1.6s infinite;
+}
+
+@keyframes bounceDown {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}
