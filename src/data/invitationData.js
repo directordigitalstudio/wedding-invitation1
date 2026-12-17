@@ -3,22 +3,21 @@
 // =====================================
 
 export const invitationData = {
-
-// बॅकग्राउंड म्युझिक फाइल (public/music/wedding.mp3)
+  // बॅकग्राउंड म्युझिक फाइल (public/music/wedding.mp3)
   bgMusic: "/music/wedding.mp3",
 
   // नवरदेवाचे आजी-आजोबा
   grandparents: {
     motherName: "श्रीमती शांताबाई तुकाराम देशमुख",
     fatherName: "श्री. तुकाराम रामराव देशमुख",
-relation: "यांचे नातू",
+    relation: "यांचे नातू",
   },
 
-  // नवरीचे आजी-आजोबा (नवीन जोडलेले)
+  // नवरीचे आजी-आजोबा
   brideGrandparents: {
     motherName: "श्रीमती पार्वतीबाई बाळासाहेब पाटील",
     fatherName: "श्री. बाळासाहेब गोविंदराव पाटील",
-relation: "यांची नात",
+    relation: "यांची नात",
   },
 
   groomTitle: "चि.",
@@ -28,7 +27,7 @@ relation: "यांची नात",
   brideName: "प्रिया",
 
   // नवरी-नवरदेवाचा मुख्य फोटो (Box उघडल्यावर पहिले दिसेल)
-  couplePhoto: "/images/couplePhoto.png",
+  couplePhoto: "/images/couplePhoto.jpg",
   coupleQuote: "दोन मनांचे सुंदर मिलन, आयुष्यभराची साथ...",
 
   groomFamily: {
@@ -46,6 +45,28 @@ relation: "यांची नात",
   invitationMessage:
     "आमच्या शुभविवाहाच्या मंगलमय प्रसंगी आपण सहकुटुंब उपस्थित राहून वधू-वरांना शुभाशीर्वाद द्यावेत, ही नम्र विनंती.",
 
+  // पृष्ठ २: फक्त साखरपुडा सोहळा
+  sakharpuda: {
+    title: "साखरपुडा सोहळा",
+    subtitle: "वडीलधाऱ्यांच्या आशीर्वादाने शुभ आरंभ",
+    photo: "/images/sakharpuda.jpg",
+    date: "२८ ऑक्टोबर २०२६",
+    time: "सायंकाळी ०६:०० वाजता",
+    venue: "वसमत रोड, परभणी",
+    description:
+      "परिवार व आप्तेष्टांच्या उपस्थितीत संपन्न होणारा आमचा साखरपुडा सोहळा.",
+  },
+
+  // पृष्ठ ४: काउंटडाऊन व Save the Date
+  countdown: {
+    title: "मंगल क्षणाची प्रतीक्षा",
+    subtitle: "आमच्या शुभविवाहाला उरलेला वेळ",
+    targetDateISO: "2027-02-13T11:30:00+05:30",
+    displayDate: "१३ फेब्रुवारी २०२७ • सकाळी ११:३० वाजता",
+    calendarUrl:
+      "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%81%E0%A4%B2+%E0%A4%B5+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%B6%E0%A5%81%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9&dates=20270213T060000Z/20270213T100000Z&details=%E0%A4%B8%E0%A4%B9%E0%A4%95%E0%A5%81%E0%A4%9F%E0%A5%81%E0%A4%82%E0%A4%AC+%E0%A4%89%E0%A4%AA%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%A4+%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%82%E0%A4%A8+%E0%A4%B5%E0%A4%A7%E0%A5%82-%E0%A4%B5%E0%A4%B0%E0%A4%BE%E0%A4%82%E0%A4%A8%E0%A4%BE+%E0%A4%B6%E0%A5%81%E0%A4%AD%E0%A4%BE%E0%A4%B6%E0%A5%80%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%A6+%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B5%E0%A5%87%E0%A4%A4.&location=Vasmat+Road%2C+Parbhani%2C+Maharashtra",
+  },
+
   haldi: {
     title: "हळदी समारंभ",
     subtitle: "पिवळ्या रंगाची उधळण आणि आनंदाचा सोहळा",
@@ -54,8 +75,8 @@ relation: "यांची नात",
     venue: "वसमत रोड, परभणी",
     description:
       "प्रेम, हास्य आणि मंगलमय आशीर्वादांनी नटलेल्या या हळदी समारंभात आपले सहर्ष स्वागत आहे.",
-
-photo: "/images/haldi.png",  },
+    photo: "/images/haldi.jpg",
+  },
 
   sangeet: {
     title: "मेहंदी आणि संगीत",
@@ -65,6 +86,19 @@ photo: "/images/haldi.png",  },
     venue: "जिंतूर रोड, परभणी",
     description:
       "मेंदीच्या रंगात आणि संगीताच्या सुरांत न्हाऊन निघालेल्या या खास संध्याकाळी नक्की या.",
+    photo: "/images/sangeet.jpg",
+  },
+
+  // प्री-वेडिंग फोटो गॅलरी
+  gallery: {
+    title: "आठवणींचा अल्बम",
+    subtitle: "आमच्या काही खास क्षणांची झलक",
+    photos: [
+      { src: "/images/couplePhoto.jpg", caption: "शाही क्षण" },
+      { src: "/images/haldi.jpg", caption: "हळदीचा रंग" },
+      { src: "/images/gallery3.jpg", caption: "आयुष्यभराची साथ" },
+      { src: "/images/sangeet.jpg", caption: "आनंदाचा सोहळा" },
+    ],
   },
 
   weddingCeremony: {
@@ -75,6 +109,67 @@ photo: "/images/haldi.png",  },
     venue: "वसमत रोड",
     address: "परभणी, महाराष्ट्र - ४३१४०१",
     mapLink: "https://www.google.com/maps/search/?api=1&query=Parbhani+Maharashtra",
+  },
+
+  // स्नेहभोजन / रिसेप्शन
+  reception: {
+    title: "स्नेहभोजन समारंभ",
+    subtitle: "मंगल सोहळ्यानंतर स्वादिष्ट भोजनाचा आनंद",
+    date: "१३ फेब्रुवारी २०२७",
+    time: "दुपारी १२:३० वाजता पुढे",
+    venue: "वसमत रोड, परभणी",
+    note: "आपण सहकुटुंब उपस्थित राहून भोजनाचा आस्वाद घ्यावा, ही नम्र विनंती.",
+    photo: "/images/reception.jpg",
+  },
+
+  // WhatsApp RSVP (तुमचा खरा नंबर country code 91 सह टाका)
+  rsvp: {
+    title: "आगमन कळवा",
+    subtitle: "आपली उपस्थिती व्हॉट्सॲपवर कळवा",
+    whatsappNumber: "919763224708",
+    eventOptions: ["हळदी समारंभ", "मेहंदी व संगीत", "शुभविवाह व स्नेहभोजन"],
+  },
+
+  // संपर्क आणि प्रवास मार्गदर्शन (येथे खरे मोबाईल नंबर टाका)
+  contactInfo: {
+    title: "संपर्क आणि प्रवास मार्गदर्शन",
+    subtitle: "कोणत्याही मदतीसाठी आमच्याशी संपर्क साधा",
+    contacts: [
+      {
+        name: "श्री. संतोष देशमुख",
+        role: "वराचे वडील",
+        phone: "+919800000000",
+        displayPhone: "+91 9800000000",
+      },
+      {
+        name: "श्री. राजेंद्र पाटील",
+        role: "वधूचे वडील",
+        phone: "+919800000000",
+        displayPhone: "+91 9800000000",
+      },
+    ],
+    travelTips: [
+      { icon: "🚆", label: "परभणी रेल्वे स्टेशन", detail: "विवाहस्थळापासून सुमारे ३ कि.मी." },
+      { icon: "🚌", label: "परभणी बस स्थानक", detail: "विवाहस्थळापासून सुमारे २.५ कि.मी." },
+      { icon: "🅿️", label: "पार्किंग व्यवस्था", detail: "प्रशस्त आणि सुरक्षित वाहनतळ उपलब्ध." },
+    ],
+  },
+
+  // निमंत्रक आणि बालगोपाळ आग्रहाचे निमंत्रण
+  hostsAndKids: {
+    title: "निमंत्रक परिवार",
+    subtitle: "आपले नम्र",
+    families: [
+      "श्री. संतोष तुकाराम देशमुख व सौ. सुनीता संतोष देशमुख",
+      "श्री. राजेंद्र बालासाहेब पाटील व सौ. संगीता राजेंद्र पाटील",
+      "समस्त देशमुख व पाटील परिवार, परभणी",
+    ],
+    kidsCorner: {
+      title: "बालगोपाळांचे आग्रहाचे निमंत्रण",
+      message: "आमच्या दादाच्या लग्नाला नक्की यायचं हं!",
+      names: "आरव, अनन्या, स्वरा आणि ओम",
+    //   photo: "/images/kids.jpg",
+    },
   },
 
   // शेवटचे आशीर्वाद पेज

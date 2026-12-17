@@ -123,7 +123,7 @@ export default function RoyalEnvelopeCard(props) {
           aria-expanded={opened}
         >
           <img
-            src="/images/invitation-front.jpeg"
+            src="/images/invitation-front.jpg"
             alt="राजेशाही मराठी लग्नपत्रिका"
           />
           <span className="cover-shimmer" />
